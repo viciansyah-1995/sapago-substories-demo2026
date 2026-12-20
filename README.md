@@ -33,7 +33,7 @@ Widget resmi Sapago khusus Substories sudah diaktifkan melalui `dist/sapago.conf
 window.SAPAGO_CONFIG = {
   publicKey: 'lc_pk_S5TVST9zc6xP5PFp62-j1fHkgrTHnCzx',
   scriptUrl: 'https://sapago.id/livechat/widget.js',
-  apiUrl: 'https://api.talky.id/v1/public/livechat',
+  apiUrl: 'https://api.sapago.id/v1/public/livechat',
   widgetUrl: 'https://sapago.id/livechat/widget'
 };
 ```
